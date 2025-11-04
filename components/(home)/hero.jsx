@@ -345,7 +345,7 @@ export default function Hero() {
                     </div>
 
                     {/* === HERO CONTENT === */}
-                    <div className="container slider-height d-flex align-items-end">
+                    <div className="container max-w-full px-4 md:px-6 lg:px-8 slider-height d-flex align-items-endcontainer slider-height d-flex align-items-end">
                         <div className="row justify-content-center align-items-center h-100">
                             {/* TEXTE */}
                             <div className="col-xl-5 col-lg-6 col-md-12 col-sm-11 col-12 d-flex align-items-center justify-content-center">
@@ -400,7 +400,7 @@ export default function Hero() {
 
                             {/* IMAGE */}
                             <div className="col-xl-7 col-lg-6 col-md-7 col-sm-10 col-12 d-flex justify-content-center align-items-end h-100">
-                                <div className={`slider-img pl-120 position-relative z-index1 hero-image-container ${isVisible ? 'animate-fadeInRight' : ''}`}
+                                <div className={`slider-img pl-4 md:pl-20 lg:pl-120 position-relative z-index1 hero-image-container ${isVisible ? 'animate-fadeInRight' : ''}`}
                                      style={{
                                          animationDelay: '0.8s',
                                          opacity: isVisible ? 1 : 0

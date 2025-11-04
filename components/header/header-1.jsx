@@ -39,7 +39,7 @@ export default function Header1() {
                     <Image
                       height={46}
                       width={201}
-                      src="/images/education/Sans titre-1.png"
+                      src="/images/logo/logo2.png"
                       alt="THAMES"
                       className="h-100 w-auto"
                       priority

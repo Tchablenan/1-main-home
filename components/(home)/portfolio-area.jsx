@@ -56,11 +56,11 @@ export default function PortfolioArea() {
             <button
               key={cat.key}
               onClick={() => setActiveFilter(cat.key)}
-              className={`px-5 py-2 text-sm font-medium rounded-full border transition-all duration-300 ${
-                activeFilter === cat.key
-                  ? "bg-green-500 text-white border-green-500 shadow-lg"
-                  : "border-gray-500 text-gray-700 dark:text-gray-300 hover:bg-green-100/20"
-              }`}
+className={`px-5 py-2 text-sm font-medium rounded-full border transition-all duration-300 ${
+  activeFilter === cat.key
+    ? "bg-[#80db66] text-black border-[#80db66] shadow-lg shadow-[#80db66]/30"
+    : "bg-[#1a1a1a] text-gray-300 border-[#2a2a2a] hover:bg-[#80db66]/10 hover:text-[#80db66] hover:border-[#80db66]/50"
+}`}
             >
               {cat.label}
             </button>

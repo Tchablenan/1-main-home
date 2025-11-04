@@ -6,7 +6,7 @@ export const translations = {
       portfolio: "Projects",
       services: "Services",
       contact: "Contact",
-      switch: "Français",
+      switch: "Fr",
     },
     hero: {
       hello: "Hello I'm",
@@ -44,7 +44,7 @@ export const translations = {
       portfolio: "Projets",
       services: "Services",
       contact: "Contact",
-      switch: "English",
+      switch: "En",
     },
     hero: {
       hello: "Bonjour, je suis",

@@ -1,11 +1,10 @@
 "use client";
-
 import { useState } from "react";
 import { useLanguage } from "@/app/providers/LanguageProvider";
 import { skillsGrid } from "@/data/skillsGrid";
 
 export default function SkillArea() {
-  const { lang } = useLanguage();
+      const { lang } = useLanguage();
 
   // ✅ Utiliser une langue par défaut si aucune n’existe
   const data = skillsGrid[lang] || skillsGrid["fr"];
@@ -18,28 +17,26 @@ export default function SkillArea() {
     selectedCategory === "Tous"
       ? data
       : data.filter((item) => item.category === selectedCategory);
-
-  return (
-    <section className="py-20 bg-transparent" id="skills">
-      <div className="max-w-7xl mx-auto px-6">
+    return (
+        <div className="skill-area over-hidden position-relative pt-130 pb-110">
             <div className="marquee-w mb-125">
-        <div className="marquee">
-          <span className="pl-4">
-            Full-Stack Developer from Lomé, Togo *
-          </span>
-          <span className="pl-4">
-            Full-Stack Developer from Lomé, Togo *
-          </span>
-        </div>
-        <div className="marquee marquee2 pb-1">
-          <span className="pl-4">
-            I’m Open for New Projects * Let’s Work Together *
-          </span>
-          <span className="pl-4">
-            I’m Open for New Projects * Let’s Work Together *
-          </span>
-        </div>
-      </div>
+                <div className="marquee">
+                    <span className="pl-4">
+                              Full-Stack Developer from Lomé, Togo *
+                    </span>
+                    <span className="pl-4">    
+                        Full-Stack Developer from Lomé, Togo *
+                    </span>
+                </div>
+                <div className="marquee marquee2 pb-1">
+                    <span className="pl-4">
+                        I’m Open for new projects * Let’s Work Together *
+                    </span>
+                    <span className="pl-4">
+                        I’m Open for new projects * Let’s Work Together *
+                    </span>
+                </div>
+            </div>
         {/* ---- Titre ---- */}
         <div className="text-center mb-12">
           <span className="text-theme uppercase font-semibold tracking-widest">
@@ -60,17 +57,17 @@ export default function SkillArea() {
         {/* ---- Boutons de filtre ---- */}
         <div className="flex flex-wrap justify-center gap-3 mb-12">
           {categories.map((cat) => (
-            <button
-              key={cat}
-              onClick={() => setSelectedCategory(cat)}
-              className={`px-5 py-2 rounded-full text-sm font-medium border transition-all duration-300 ${
-                selectedCategory === cat
-                  ? "bg-theme text-white border-theme"
-                  : "bg-transparent text-gray-700 dark:text-gray-300 border-gray-400 dark:border-gray-700 hover:bg-theme hover:text-white"
-              }`}
-            >
-              {cat}
-            </button>
+<button
+  key={cat}
+  onClick={() => setSelectedCategory(cat)}
+className={`px-5 py-2 rounded-full text-sm font-medium border transition-all duration-500 ${
+  selectedCategory === cat
+    ? "bg-[#80db66] text-[#0a0a0a] border-transparent scale-105 shadow-xl shadow-[#80db66]/25"
+    : "bg-[#0f0f0f] text-[#80db66]/70 border-[#80db66]/10 hover:bg-[#0f0f0f] hover:border-[#80db66]/30 hover:text-[#80db66]"
+}`}
+>
+  {cat}
+</button>
           ))}
         </div>
 
@@ -118,7 +115,7 @@ export default function SkillArea() {
               : "No skills found in this category."}
           </div>
         )}
-      </div>
-    </section>
-  );
+            
+        </div>
+    );
 }
